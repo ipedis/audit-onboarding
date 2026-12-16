@@ -14,7 +14,7 @@ COPY src/ ./src/
 
 RUN yarn vite build
 
-FROM nginx:1.31.10-alpine-slim AS runtime
+FROM nginx:1.31.11-alpine-slim AS runtime
 
 USER root
 
