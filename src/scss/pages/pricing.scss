@@ -43,6 +43,11 @@
    FIXTURES PÉDAGOGIQUES — NE PAS CORRIGER SANS CADRAGE
    ========================================================== */
 
+body {
+  color: initial;
+  background-color: initial;
+}
+
 @media screen and (max-width: 1023px) {
   .card-height {
     max-height: 350px !important;
