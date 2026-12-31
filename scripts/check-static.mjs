@@ -1,4 +1,4 @@
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { basename, extname, relative, resolve } from 'node:path';
 
 const projectRoot = resolve(import.meta.dirname, '..');
@@ -208,7 +208,24 @@ function checkLayoutArchitecture() {
   }
 }
 
+function checkReportSize(directory) {
+  const page = resolve(directory, 'index.html');
+  const report = 'assets/rapport-city-stars-2025.pdf';
+  const file = resolve(directory === sourceRoot ? publicRoot : directory, report);
+  if (!existsSync(page) || !existsSync(file)) {
+    addError(page, 'Page ou rapport City Stars manquant');
+    return;
+  }
+
+  const size = Math.ceil(statSync(file).size / 1024);
+  const link = readFileSync(page, 'utf8').match(/<a href="assets\/rapport-city-stars-2025\.pdf">([^<]*)<\/a>/);
+  if (!link?.[1].includes(`(PDF, ${size} Ko)`)) {
+    addError(page, `Le lien du rapport City Stars doit indiquer (PDF, ${size} Ko)`);
+  }
+}
+
 function checkPageInventory(directory) {
+  checkReportSize(directory);
   const actualPages = readdirSync(directory)
     .filter((file) => file.endsWith('.html'))
     .sort();

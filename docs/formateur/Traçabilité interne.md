@@ -17,7 +17,7 @@
 | Lien Blog partagé | Inventaire Vite | Destination `blog-home.html` | Fixture corrigée |
 | Poids PDF affiché | Taille réelle 240 114 octets | Libellé 235 Ko | Fixture corrigée |
 | PDF liste d’outils | `pdfinfo`, rendu des 3 pages et extraction | 3 pages, balisé, 13 entrées Chrome, 7 Firefox et coordonnées | Confirmé, fichier conservé |
-| PDF restitution | `pdfinfo` | Présent, 1 page, balisé, 95 760 octets | Confirmé, fichier conservé |
+| PDF restitution | `pdfinfo` | Rapport fictif City Stars, 1 page, balisé, 95 760 octets | Libellé 94 Ko |
 | Anomalies pédagogiques | HTML, CSS et JavaScript sous `src/` | Scénarios annoncés encore présents | Volontairement conservé |
 | Garde-fou documentaire | `scripts/check-static.mjs` | Fiches, thèmes et références HTML contrôlés | Ajouté |
 | DOCX historique | État Git fourni | Suppression existante | Non restauré, non modifié |

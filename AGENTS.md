@@ -24,7 +24,9 @@ Ces consignes s’appliquent à l’ensemble du dépôt. Le projet est un site m
 - Ne pas introduire de nouvelle dépendance si le besoin peut être couvert par les dépendances et fichiers existants.
 - Pour un changement de style partagé, modifier `src/scss/global.scss` ; pour un style propre à une page, modifier sa feuille homonyme sous `src/scss/pages/`. Conserver dans chaque feuille la séparation entre styles techniques et fixtures pédagogiques. Le CSS livré est généré par Vite et ne doit pas être versionné séparément.
 - Conserver le contrat `city-stars-page` des 17 pages et assembler le HTML commun avec `src/layouts/page.html` et `src/layouts/partials/`. Les fragments sont des sources de build et ne doivent pas être chargés par une requête côté navigateur ni publiés séparément dans `dist/`.
-- Ne pas remplacer ni republier hors du dépôt les PDF de `src/public/assets/` sans autorisation explicite. Ces documents sont des fixtures approuvées du parcours.
+- Traiter le dépôt, son historique et les sites déployés comme publics. Utiliser des rapports entièrement fictifs, créés de zéro, sans données client ni coordonnées réelles, y compris dans les métadonnées. Ne jamais ajouter de livrable client, même temporairement.
+- Ne pas remplacer ni republier les PDF de `src/public/assets/` sans autorisation explicite. La présence d’un fichier dans Git ne vaut pas accord de diffusion. Pour tout document tiers, vérifier au préalable l’autorisation écrite du titulaire des droits et son périmètre.
+- Pour tout remplacement autorisé, vérifier le contenu, les métadonnées, le balisage et le rendu. Reporter la taille réelle dans le lien (Ko arrondis au supérieur, 1 Ko = 1 024 octets) et le nombre d’octets dans la traçabilité interne.
 
 ## Documentation
 
