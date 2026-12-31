@@ -17,7 +17,9 @@
 | Lien Blog partagé | Inventaire Vite | Destination `blog-home.html` | Fixture corrigée |
 | Poids PDF affiché | Taille réelle 240 114 octets | Libellé 235 Ko | Fixture corrigée |
 | PDF liste d’outils | `pdfinfo`, rendu des 3 pages et extraction | 3 pages, balisé, 13 entrées Chrome, 7 Firefox et coordonnées | Confirmé, fichier conservé |
-| PDF restitution | `pdfinfo` | Rapport fictif City Stars, 1 page, balisé, 95 760 octets | Libellé 94 Ko |
+| Couleurs par défaut (10.5) | Styles calculés dans Chrome sur les 17 pages | Fond de `body` transparent sur `pricing.html`, couleurs inchangées ailleurs | Anomalie rétablie |
+| PDF restitution (13.3) | `pdfinfo`, structure PDF et lien sur `index.html` | Rapport fictif City Stars, 1 page, non balisé, sans titre ni langue, 91 401 octets, sans alternative | Libellé 90 Ko |
+| Orientation (13.9) | Chrome, mobile simulé et ordinateur | Sur les 16 pages avec `main`, contenu masqué uniquement en paysage avec `pointer: coarse`. `portfolio-overview.html` ne contient pas de `main`. | Anomalie rétablie |
 | Anomalies pédagogiques | HTML, CSS et JavaScript sous `src/` | Scénarios annoncés encore présents | Volontairement conservé |
 | Garde-fou documentaire | `scripts/check-static.mjs` | Fiches, thèmes et références HTML contrôlés | Ajouté |
 | DOCX historique | État Git fourni | Suppression existante | Non restauré, non modifié |

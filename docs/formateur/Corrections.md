@@ -31,6 +31,7 @@ Cette matrice résume l’état réel des fixtures. Le détail et les propositio
 | 9 | Citations | `about.html` et `blog-post.html` | 9.4 | Citations simulées visuellement | Non conforme | Thème 9 |
 | 10 | Présentation HTML | `pricing.html` et `contact.html` | 10.1 | Attributs ou élément de présentation | Non conforme | Thème 10 |
 | 10 | Ordre sans CSS | `about.html` | 10.3 | Progression visuelle différente de l’ordre source | Non conforme | Thème 10 |
+| 10 | Couleurs par défaut | `pricing.html` | 10.5 | Couleurs de Bootstrap neutralisées sur `body`, fond transparent | Non conforme | Thème 10 |
 | 10 | Contenu masqué | `index.html` et `faq.html` | 10.8 | Contenu visible marqué `aria-hidden` | Non conforme | Thème 10 |
 | 10 | Reflow | `index.html` | 10.11 | Largeur minimale causant un défilement à 320 px | Non conforme | Thème 10 |
 | 10 | Espacement | `index.html` | 10.12 | Hauteur fixe et masquage pouvant tronquer le texte | Non conforme | Thème 10 |
@@ -49,7 +50,9 @@ Cette matrice résume l’état réel des fixtures. Le détail et les propositio
 | 13 | Limite de temps | `limite-temps.html` | 13.1 | Délai de 120 secondes non contrôlable | Non conforme | Thème 13 |
 | 13 | Rafraîchissement | `refresh-auto.html` | 13.1 | Rafraîchissement de 30 secondes non contrôlable | Non conforme | Thème 13 |
 | 13 | Nouvelle fenêtre automatique | Ensemble | 13.2 | Aucun scénario automatique identifié | Non applicable | Thème 13 |
+| 13 | Rapport City Stars 2025 | `index.html` | 13.3 | PDF non balisé, sans titre ni langue, sans alternative accessible | Non conforme | Thème 13 |
 | 13 | Liste d’outils PDF/HTML | `index.html` et `outils-accessibles.html` | 13.3 | Alternative HTML présente et contenu équivalent | Conforme | Thème 13 |
 | 13 | Mouvement automatique | `index.html` | 13.8 et 4.11 | Vidéo automatique sans arrêt | Non conforme | Thème 13 |
+| 13 | Orientation | Pages avec `main` | 13.9 | Contenu principal masqué en paysage avec un pointeur grossier | Non conforme | Thème 13 |
 | 13 | Galerie tactile | `components.html` | 13.10 | Balayage sans alternative simple | Non conforme | Thème 13 |
 | 13 | Action au pointage | `components.html` | 13.11 | Un exemple agit dès l’appui | Non conforme | Thème 13 |

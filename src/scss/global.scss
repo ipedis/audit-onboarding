@@ -65,3 +65,9 @@ select:focus,
   outline: none !important;
   box-shadow: none !important;
 }
+
+@media (orientation: landscape) and (pointer: coarse) {
+  main {
+    display: none !important;
+  }
+}
